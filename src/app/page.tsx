@@ -65,35 +65,35 @@ export default function LandingPage() {
           handle: "Phoenix, AZ",
           testimonial: "Desert Oasis showed up within the hour and had our burst pipe fixed before dinner.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-happy-customer-warm-lighti-1775645682404-0189600a.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-happy-customer-warm-lighti-1775645682404-0189600a.png?_wi=1",
         },
         {
           name: "David M.",
           handle: "Mesa, AZ",
           testimonial: "Jorge and his team replaced our entire water line in one day. Highly recommend.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-satisfied-customer-soft-li-1775645682730-c2b147fd.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-satisfied-customer-soft-li-1775645682730-c2b147fd.png?_wi=1",
         },
         {
           name: "Linda P.",
           handle: "Chandler, AZ",
           testimonial: "Our water heater died at 11pm. They arrived by midnight. That's integrity.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-happy-customer-bright-and--1775645682343-281c0d00.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-happy-customer-bright-and--1775645682343-281c0d00.png?_wi=1",
         },
         {
           name: "Angela K.",
           handle: "Gilbert, AZ",
           testimonial: "Three other plumbers quoted double. Desert Oasis gave us a fair price and did the job perfectly.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-satisfied-customer-modern--1775645682543-10ddc556.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-satisfied-customer-modern--1775645682543-10ddc556.png?_wi=1",
         },
         {
           name: "Mike J.",
           handle: "Scottsdale, AZ",
           testimonial: "Professional, fast, and very clean. Highly recommended for any plumbing needs.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-happy-customer-clean-and-b-1775645684670-3b8e1bd5.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-happy-customer-clean-and-b-1775645684670-3b8e1bd5.png?_wi=1",
         },
       ]}
       tag="Family-Owned Since 2008"
@@ -172,7 +172,7 @@ export default function LandingPage() {
             "Leaky Faucets",
             "Slow Drains",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/close-up-of-high-quality-plumbing-work-o-1775645682042-5ea3959f.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/close-up-of-high-quality-plumbing-work-o-1775645682042-5ea3959f.png?_wi=1",
         },
         {
           id: "2",
@@ -181,7 +181,7 @@ export default function LandingPage() {
             "Full Installs",
             "Fixtures",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/close-up-of-a-modern-bathroom-faucet-wit-1775645682174-a3ce448e.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/close-up-of-a-modern-bathroom-faucet-wit-1775645682174-a3ce448e.png?_wi=1",
         },
         {
           id: "3",
@@ -190,7 +190,7 @@ export default function LandingPage() {
             "Tank",
             "Tankless",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/a-new-modern-water-heater-installation-i-1775645681813-b8df3815.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/a-new-modern-water-heater-installation-i-1775645681813-b8df3815.png?_wi=1",
         },
         {
           id: "4",
@@ -199,7 +199,7 @@ export default function LandingPage() {
             "Rough-in",
             "Finish",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/close-up-of-high-quality-plumbing-work-o-1775645682042-5ea3959f.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/close-up-of-high-quality-plumbing-work-o-1775645682042-5ea3959f.png?_wi=2",
         },
         {
           id: "5",
@@ -208,7 +208,7 @@ export default function LandingPage() {
             "Installation",
             "Service",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/close-up-of-a-modern-bathroom-faucet-wit-1775645682174-a3ce448e.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/close-up-of-a-modern-bathroom-faucet-wit-1775645682174-a3ce448e.png?_wi=2",
         },
         {
           id: "6",
@@ -217,7 +217,7 @@ export default function LandingPage() {
             "Flooding",
             "No-Water",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/a-new-modern-water-heater-installation-i-1775645681813-b8df3815.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/a-new-modern-water-heater-installation-i-1775645681813-b8df3815.png?_wi=2",
         },
       ]}
       title="Expert Plumbing for Every Situation"
@@ -246,35 +246,35 @@ export default function LandingPage() {
           name: "David M.",
           handle: "Mesa, AZ",
           testimonial: "Jorge and his team replaced our entire water line in one day. The pricing was fair.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-happy-customer-warm-lighti-1775645682404-0189600a.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-happy-customer-warm-lighti-1775645682404-0189600a.png?_wi=2",
         },
         {
           id: "2",
           name: "Linda P.",
           handle: "Chandler, AZ",
           testimonial: "Our water heater died at 11pm. I called Desert Oasis and a tech was here by midnight.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-satisfied-customer-soft-li-1775645682730-c2b147fd.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-satisfied-customer-soft-li-1775645682730-c2b147fd.png?_wi=2",
         },
         {
           id: "3",
           name: "Angela K.",
           handle: "Gilbert, AZ",
           testimonial: "Three other plumbers quoted double. Desert Oasis gave us a fair price and perfect service.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-happy-customer-bright-and--1775645682343-281c0d00.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-happy-customer-bright-and--1775645682343-281c0d00.png?_wi=2",
         },
         {
           id: "4",
           name: "Teresa R.",
           handle: "Phoenix, AZ",
           testimonial: "They were done before we got home from work. Incredible service.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-satisfied-customer-modern--1775645682543-10ddc556.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-satisfied-customer-modern--1775645682543-10ddc556.png?_wi=2",
         },
         {
           id: "5",
           name: "Mike J.",
           handle: "Scottsdale, AZ",
           testimonial: "Professional, fast, and very clean. Highly recommended for any plumbing needs.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-happy-customer-clean-and-b-1775645684670-3b8e1bd5.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/headshot-of-a-happy-customer-clean-and-b-1775645684670-3b8e1bd5.png?_wi=2",
         },
       ]}
       title="Neighbors Trust Us"
