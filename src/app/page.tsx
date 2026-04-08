@@ -176,7 +176,7 @@ export default function LandingPage() {
 
   <div id="faq" data-section="faq">
       <FaqSplitMedia
-      textboxLayout="split"
+      textboxLayout="split-actions"
       useInvertedBackground={false}
       faqs={[
         {
@@ -185,6 +185,9 @@ export default function LandingPage() {
           id: "2",          title: "What are your service areas?",          content: "We cover all of Phoenix, Scottsdale, Mesa, Chandler, Gilbert, and surrounding Valley cities."},
         {
           id: "3",          title: "Is your work guaranteed?",          content: "Every job is backed by a full 2-year labor warranty for your complete peace of mind."},
+      ]}
+      buttons={[
+        { text: "Call Now", href: "tel:+16238884631" }
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bye5KTJv4YA9hwTeogtt4l5M3O/a-professional-technician-explaining-som-1775645681718-5e70d5aa.png"
       title="Common Questions"
